@@ -1,0 +1,6 @@
+{"alert_id": "A-001", "timestamp": "2026-10-01T10:00:10Z", "asset_id": "192.0.2.10", "rule_id": "1:9000001:1", "message": "Fabricated fixture alert; no live detection executed"}
+{"alert_id": "A-002", "timestamp": "2026-10-01T10:04:10Z", "asset_id": "192.0.2.10", "rule_id": "1:9000001:1", "message": "Fabricated fixture alert; no live detection executed"}
+{"alert_id": "A-003", "timestamp": "2026-10-01T10:06:20Z", "asset_id": "192.0.2.10", "rule_id": "1:9000001:1", "message": "Fabricated fixture alert; no live detection executed"}
+{"alert_id": "A-004", "timestamp": "2026-10-01T10:07:10Z", "asset_id": "192.0.2.20", "rule_id": "1:9000001:1", "message": "Fabricated fixture alert; no live detection executed"}
+{"alert_id": "A-005", "timestamp": "2026-10-01T10:08:10Z", "asset_id": "192.0.2.10", "rule_id": "1:9000001:1", "message": "Fabricated fixture alert; no live detection executed"}
+{"alert_id": "A-006", "timestamp": "2026-10-01T10:00:10Z", "asset_id": "192.0.2.99", "rule_id": "1:9000001:1", "message": "Fabricated fixture alert; no live detection executed"}

@@ -1,0 +1,4 @@
+test_id,alert_id,decision,reviewer,rationale
+ADV-001,A-001,confirm,Fictional demo reviewer,Synthetic example of confirmed event linkage; not an actual analyst review.
+BEN-001,A-002,confirm,Fictional demo reviewer,Synthetic example of a known-benign case generating the mapped alert.
+ADV-008,A-005,reject,Fictional demo reviewer,Synthetic example of an unrelated event in the same time window.

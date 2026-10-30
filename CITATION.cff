@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite a specific published release or commit; this locally prepared alpha has no DOI."
+title: "Detection Evidence Kit"
+type: software
+authors:
+  - family-names: "Orumwense"
+    given-names: "Austin"
+version: "0.1.0a1"
+license: MIT
+abstract: "An offline toolkit for linking controlled security tests to alerts and recording human evidence review."

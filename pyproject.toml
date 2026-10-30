@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "detection-evidence-kit"
+version = "0.1.0a1"
+description = "Offline, human-reviewed correlation of controlled security tests and alerts"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+authors = [{name = "Austin Orumwense"}]
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+
+[project.scripts]
+detection-evidence = "detection_evidence.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["detection_evidence*"]
+
+[tool.setuptools.package-data]
+detection_evidence = ["data/*.csv", "data/*.jsonl"]

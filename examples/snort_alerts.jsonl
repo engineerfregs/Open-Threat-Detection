@@ -1,0 +1,6 @@
+{"seconds": 1790848810.0, "src_addr": "192.0.2.10", "dst_addr": "198.51.100.5", "rule": "1:9000001:1", "msg": "Fabricated fixture alert; no live detection executed"}
+{"seconds": 1790849050.0, "src_addr": "192.0.2.10", "dst_addr": "198.51.100.5", "rule": "1:9000001:1", "msg": "Fabricated fixture alert; no live detection executed"}
+{"seconds": 1790849180.0, "src_addr": "192.0.2.10", "dst_addr": "198.51.100.5", "rule": "1:9000001:1", "msg": "Fabricated fixture alert; no live detection executed"}
+{"seconds": 1790849230.0, "src_addr": "192.0.2.20", "dst_addr": "198.51.100.5", "rule": "1:9000001:1", "msg": "Fabricated fixture alert; no live detection executed"}
+{"seconds": 1790849290.0, "src_addr": "192.0.2.10", "dst_addr": "198.51.100.5", "rule": "1:9000001:1", "msg": "Fabricated fixture alert; no live detection executed"}
+{"seconds": 1790848810.0, "src_addr": "192.0.2.99", "dst_addr": "198.51.100.5", "rule": "1:9000001:1", "msg": "Fabricated fixture alert; no live detection executed"}

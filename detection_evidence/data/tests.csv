@@ -1,0 +1,11 @@
+test_id,scenario,asset_id,kind,execution_status,telemetry_status,started_at,ended_at,expected_rule_ids,notes
+ADV-001,Synthetic controlled request A,192.0.2.10,adversary,succeeded,verified,2026-10-01T10:00:00Z,2026-10-01T10:00:30Z,1:9000001:1,Fabricated test and alert; fictional review confirms the linkage.
+ADV-002,Synthetic unobserved action,192.0.2.10,adversary,succeeded,verified,2026-10-01T10:01:00Z,2026-10-01T10:01:30Z,1:9000002:1,No matching expected-rule alert in this synthetic fixture.
+ADV-003,Synthetic incomplete telemetry,192.0.2.10,adversary,succeeded,missing,2026-10-01T10:02:00Z,2026-10-01T10:02:30Z,1:9000001:1,Excluded from eligible-case denominator.
+ADV-004,Synthetic unsuccessful test,192.0.2.10,adversary,failed,verified,2026-10-01T10:03:00Z,2026-10-01T10:03:30Z,1:9000001:1,Execution failure must not be treated as a missed detection.
+BEN-001,Synthetic legitimate admin request,192.0.2.10,benign,succeeded,verified,2026-10-01T10:04:00Z,2026-10-01T10:04:30Z,1:9000001:1,Fictional reviewer confirms that the alert relates to benign activity.
+BEN-002,Synthetic quiet benign control,192.0.2.10,benign,succeeded,verified,2026-10-01T10:05:00Z,2026-10-01T10:05:30Z,1:9000002:1,No mapped alert; does not prove that no other alerts exist.
+ADV-005,Synthetic overlapping case A,192.0.2.10,adversary,succeeded,verified,2026-10-01T10:06:00Z,2026-10-01T10:06:30Z,1:9000001:1,Shared alert must not count twice as supported evidence.
+ADV-006,Synthetic overlapping case B,192.0.2.10,adversary,succeeded,verified,2026-10-01T10:06:10Z,2026-10-01T10:06:40Z,1:9000001:1,Shared alert remains ambiguous.
+ADV-007,Synthetic pending reviewer decision,192.0.2.20,adversary,succeeded,verified,2026-10-01T10:07:00Z,2026-10-01T10:07:30Z,1:9000001:1,Candidate match with no supplied human review.
+ADV-008,Synthetic rejected candidate,192.0.2.10,adversary,succeeded,verified,2026-10-01T10:08:00Z,2026-10-01T10:08:30Z,1:9000001:1,Fictional reviewer rejects an unrelated concurrent alert.
