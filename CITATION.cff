@@ -7,4 +7,5 @@ authors:
     given-names: "Austin"
 version: "0.1.0a1"
 license: MIT
+repository-code: "https://github.com/engineerfregs/Open-Threat-Detection"
 abstract: "An offline toolkit for linking controlled security tests to alerts and recording human evidence review."

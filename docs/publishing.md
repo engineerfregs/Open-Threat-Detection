@@ -1,6 +1,6 @@
 # Publish on GitHub
 
-Repository destination: `Austinfregs/detection-evidence-kit`.
+Repository destination: `engineerfregs/Open-Threat-Detection`.
 These instructions cover first publication and subsequent alpha releases. Check the
 actual remote repository and commit before publishing; local preparation alone does
 not establish that a remote release exists.
@@ -46,23 +46,25 @@ commit dates or use someone else's identity. Then commit and publish:
 
 ```bash
 git commit -m "Initial alpha: detection evidence correlation and review"
-gh repo create Austinfregs/detection-evidence-kit --public --source=. --remote=origin --push --description "Offline toolkit for correlating controlled security tests with alerts and recording human review."
+git remote add origin https://github.com/engineerfregs/Open-Threat-Detection.git
+git push -u origin main
 ```
 
-**The `--public` command publishes the staged project for anyone to view.** Execute it
-only after your review. Use a different repo name when the proposed one is already
-occupied. To review privately first, use `--private` instead and only change visibility
-when ready; private hosting is not a public open-source release.
+Use the push commands above only when the remote repository is empty and the local
+branch is `main`. Inspect an existing `origin` before changing it. When the remote
+already contains commits, clone it first and import the reviewed project on top of
+its history. Preserve existing files and licensing; use a branch and pull request
+when changes overlap. Never force-push this independent local history over its work.
 
-The CLI supports creating a remote from `--source` and pushing with `--push`:
-https://cli.github.com/manual/gh_repo_create
+Pushing to a public repository makes the committed files visible to everyone.
+Private repository hosting is not a public open-source release.
 
 ## Browser route
 
-On GitHub choose **New repository**, enter `detection-evidence-kit`, choose visibility,
-and leave the initial README/licence/gitignore options unselected because they are
-already in the package. Create the repository and use **Add file > Upload files** to
-upload the extracted project contents—not the ZIP file itself.
+Open `engineerfregs/Open-Threat-Detection` on GitHub and inspect its existing files.
+Use **Add file > Upload files** to upload the reviewed project contents, preserving
+the directory structure. Review replacements before committing. Upload the extracted
+contents, not the ZIP itself.
 
 Check that `.github/`, `.gitignore` and `.gitattributes` are present; hidden files can
 be missed by file pickers. Use the command-line route if folder upload does not preserve
