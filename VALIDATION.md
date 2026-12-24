@@ -88,4 +88,10 @@ action upgrades and rerun main CI after any merge before releasing.
 
 This audit inspected existing workflow records; it did not execute new tests
 or verify live Snort compatibility, real-lab detection performance, independent
-review, or external adoption. The alpha remains private pending release review.
+review, or external adoption. The alpha was private at the time of that audit.
+
+## Public prerelease verification — 24 December 2026
+
+The [public alpha v0.1.0a1](https://github.com/engineerfregs/Open-Threat-Detection/releases/tag/v0.1.0a1) was released on 24 December 2026 from commit `a76c58832a611d85039472c04176f85b35019215`. The [CI run for that exact commit](https://github.com/engineerfregs/Open-Threat-Detection/actions/runs/51484352601) passed all six jobs across Ubuntu and Windows and Python 3.11, 3.12 and 3.13.
+
+The bundled observations and reviews remain synthetic. Live Snort compatibility, detection performance, independent review and external adoption have not been verified.
