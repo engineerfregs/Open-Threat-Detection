@@ -71,3 +71,21 @@ no external lint-pass claim is made. Review style and maintainability before pub
 
 The first live validation should follow `docs/lab-validation.md`. Re-run the suite and
 record actual CI results after publication and after every substantive change.
+
+## Hosted CI verification — 24 December 2026
+
+The repository audit reviewed the recorded GitHub Actions run for main commit
+`a159e38` (30 October 2026). The [Tests workflow run #1](https://github.com/engineerfregs/Open-Threat-Detection/actions/runs/41062143861)
+reported **Success**, with all six jobs completed across Ubuntu and Windows
+using Python 3.11, 3.12 and 3.13. This is hosted CI evidence, distinct from the
+local validation described above.
+
+The run recorded six Node.js 20 deprecation warnings for the checkout and
+setup-python actions. Dependabot PRs [#1](https://github.com/engineerfregs/Open-Threat-Detection/pull/1)
+and [#2](https://github.com/engineerfregs/Open-Threat-Detection/pull/2)
+were still open at review, with 12/12 checks passing on each. Review the
+action upgrades and rerun main CI after any merge before releasing.
+
+This audit inspected existing workflow records; it did not execute new tests
+or verify live Snort compatibility, real-lab detection performance, independent
+review, or external adoption. The alpha remains private pending release review.
