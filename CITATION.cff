@@ -1,11 +1,14 @@
 cff-version: 1.2.0
-message: "Cite a specific published release or commit; this locally prepared alpha has no DOI."
+message: "Please cite the exact release or commit used. This alpha has not yet been assigned a software DOI."
 title: "Detection Evidence Kit"
 type: software
 authors:
   - family-names: "Orumwense"
     given-names: "Austin"
+    orcid: "https://orcid.org/0009-0001-9451-1578"
 version: "0.1.0a1"
+date-released: 2026-12-24
 license: MIT
 repository-code: "https://github.com/engineerfregs/Open-Threat-Detection"
-abstract: "An offline toolkit for linking controlled security tests to alerts and recording human evidence review."
+url: "https://github.com/engineerfregs/Open-Threat-Detection/releases/tag/v0.1.0a1"
+abstract: "An offline toolkit for linking controlled security tests to alerts and recording human evidence review. The demonstration is synthetic; real-lab detection performance has not been verified."
